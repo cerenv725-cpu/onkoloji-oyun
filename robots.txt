@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cerenv725-cpu.github.io/onkoloji-oyun/sitemap.xml

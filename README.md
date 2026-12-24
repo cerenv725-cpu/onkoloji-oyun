@@ -1,5 +1,5 @@
 # onkoloji-oyun
-# Onkolojide Mit mi, Gerçek mi?
+# Onkolojide Mit mi Gerçek mi?
 
 Hemşirelik hasta eğitimi için hazırlanmış 9 kartlık interaktif bilgi oyunu.
 
